@@ -76,5 +76,5 @@ Zero-configuration architecture tailored for Localhost (XAMPP/MAMP/Laragon) or m
 ---
 *Built as a Full-Stack architecture prioritizing scalability without heavy dependencies. Pure PHP, Vanilla Javascript, and SQLite.*
 
-## ⚠️ Limitations (ข้อจำกัดที่ควรทราบ)
-- **Store Hours & Date**: ระบบได้รับการออกแบบมาสำหรับสปาที่มีเวลาทำการปกติ (เช่น 10:00 น. ถึง 22:00 น.) **ไม่รองรับการจองข้ามวัน (Overnight Bookings) หรือร้านที่เปิดบริการ 24 ชั่วโมง** เนื่องจากการคำนวณและเปรียบเทียบตารางเรนเดอร์ในหน้า Dashboard จะตัดจบภายในวันเดียวกันเท่านั้น
+## ⚠️ Limitations
+- **Store Hours & Date**: The system is designed for spas with standard operating hours (e.g., 10:00 AM to 10:00 PM). It **does not support overnight bookings or 24-hour operations**, as the timeline calculation and rendering engine on the Dashboard evaluates and concludes schedules within the boundary of a single calendar day.
